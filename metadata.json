@@ -1,0 +1,5 @@
+{
+  "name": "Web Effects - Video Editor",
+  "description": "A web-based video editing interface inspired by Adobe After Effects, featuring a timeline, composition viewer, and toolbars.",
+  "requestFramePermissions": []
+}
